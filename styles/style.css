@@ -1,0 +1,85 @@
+@import url('https://fonts.googleapis.com/css2?family=Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,100;1,300;1,400;1,700;1,900&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Noto+Sans:ital,wght@0,100..900;1,100..900&display=swap');
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    
+}
+
+body{
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    background-color: #f1f1f1;
+}
+
+header{
+    justify-content: space-around;
+    padding: 1.5rem;
+    background-color: #2CA58D;
+}
+.menu{
+    display: flex;
+    justify-content: space-around;
+    list-style-type: none;
+}
+
+.menu__item__link {
+    color: #f1f1f1;
+    font-family: 'Montserrat', sans-serif;
+    font-size: 1.25rem;
+    font-weight: 600;
+    text-decoration: none;
+    cursor: pointer;
+    font-family: 'Montserrat', sans-serif;
+
+}
+
+
+.container{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.container__title {
+    font-size: 2.25rem;
+    font-family: 'Lato', sans-serif;
+}
+
+.container__text {
+    font-size: 1.5prem;
+    font-family: 'Montserrat', sans-serif;
+}
+
+.container__presentation{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    width: 50%;
+    padding: 20px;
+}
+
+.container__link{
+    width: 150px;
+    border: none;
+    margin-top: 20px;
+    padding: 20px;
+    background-color: #2CA58D;
+    border-radius: 1rem;
+    font-family: 'Montserrat', sans-serif;
+
+}
+
+.container__link__link{
+    text-align: center;
+    color: #f1f1f1;
+    font-size: 1.1rem;
+    font-weight: 600;
+}
+
+.presentation__image {
+    width: 30%;
+}
+   
+

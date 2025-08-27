@@ -1,0 +1,21 @@
+img {
+    height: 300px;
+}
+
+.cursos {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-around;
+}
+
+.curso{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    margin: 20px;
+}
+
+.curso__titulo {
+    margin-top: 15px;
+}
